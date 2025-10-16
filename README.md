@@ -86,11 +86,6 @@ forge script script/DeployNFTCertificate.sol:DeployNFTCertificate \
 ```shell
 anvil
 ```
-
-## Continuous Integration
-
-This repository uses **GitHub Actions** to automatically run tests on every push and pull request. The CI workflow is defined in `.github/workflows/test.yml`.
-
 ## License
 
 This project is licensed under the MIT License.
