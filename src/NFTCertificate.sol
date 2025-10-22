@@ -47,7 +47,7 @@ contract NFTCertificate is ERC721URIStorage, Ownable {
         emit Minted(msg.sender, tokenId, tokenURI);
     }
 
-    // Create dynamic metadata for NFT
+    //  Create dynamic metadata for NFT
 
     // Preventions
     function transferFrom(address, address, uint256) public pure override(ERC721, IERC721) {
