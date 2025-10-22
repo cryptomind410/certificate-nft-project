@@ -7,7 +7,7 @@ import "@openzeppelin/contracts/utils/Base64.sol";
 import "@openzeppelin/contracts/utils/Strings.sol";
 
 contract NFTCertificate is ERC721URIStorage, Ownable {
-    // Custom errors
+    //  Custom errors
     error CannotTransfer();
     error CannotApprove();
     error CannotApprovalForAll();
@@ -34,7 +34,7 @@ contract NFTCertificate is ERC721URIStorage, Ownable {
 
         return string(abi.encodePacked("data:application/json;base64,", Base64.encode(metadata)));
     }
-    // Minting NFT with dynamic metadata
+    //  Minting NFT with dynamic metadata
 
     function mintNFT(string memory base64Image) public onlyOwner {
         uint256 tokenId = ++_tokenIdCounter;
@@ -47,7 +47,7 @@ contract NFTCertificate is ERC721URIStorage, Ownable {
         emit Minted(msg.sender, tokenId, tokenURI);
     }
 
-    // Create dynamic metadata for NFT
+    //  Create dynamic metadata for NFT
 
     // Preventions
     function transferFrom(address, address, uint256) public pure override(ERC721, IERC721) {
